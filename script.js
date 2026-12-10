@@ -20,7 +20,7 @@ new IntersectionObserver(([e]) => bar.classList.toggle("solid", !e.isIntersectin
 }).observe(document.querySelector(".hero"));
 
 // Reveal on scroll
-const targets = document.querySelectorAll(".band > *, .job, .tile");
+const targets = document.querySelectorAll(".band > *, .job");
 targets.forEach((el) => el.classList.add("reveal"));
 const io = new IntersectionObserver(
   (entries) =>
