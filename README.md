@@ -9,7 +9,7 @@ Home · About & Education · Work Experience · Professional Experience · Conne
 
 ## Editing
 - All content is in `index.html`.
-- Colors are at the top of `style.css` (`--olive`, `--green`, `--forest`, `--plum`, `--coral`).
+- Colors are at the top of `style.css` (`--lime`, `--cyan`, `--red`, `--navy`, `--green`).
 - `resume.pdf` is the file behind the "Download Resume" button. Replace it to update your resume.
 
 ## Run locally
