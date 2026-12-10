@@ -41,8 +41,9 @@ ul { list-style: none; }
   padding: 80px 24px;
   color: #fff;
   background: var(--plum);
+  position: relative; overflow: hidden;
 }
-.hero-inner { max-width: 900px; }
+.hero-inner { max-width: 900px; position: relative; z-index: 1; }
 .hero h1 {
   font-family: "Playfair Display", serif; font-weight: 400;
   font-size: clamp(3rem, 9vw, 6.5rem); line-height: 1.05; letter-spacing: -1px;
@@ -52,15 +53,60 @@ ul { list-style: none; }
   font-family: "Montserrat", sans-serif; font-weight: 700; letter-spacing: 2px;
   font-size: clamp(.75rem, 2vw, 1rem); margin-top: 22px;
 }
-.subtag {
-  font-family: "Montserrat", sans-serif; font-weight: 600; color: #f4c9bf;
-  font-size: clamp(.85rem, 2vw, 1.05rem); letter-spacing: 1px; margin-top: 8px;
-}
 .hero-btns { display: flex; justify-content: center; margin-top: 64px; }
 
 /* BANDS */
-.band { padding: 110px 24px; text-align: center; }
-.band > * { max-width: var(--max); margin-left: auto; margin-right: auto; }
+.band { padding: 110px 24px; text-align: center; position: relative; overflow: hidden; }
+.band > :where(:not(.deco)) { max-width: var(--max); margin-left: auto; margin-right: auto; position: relative; z-index: 1; }
+
+/* DECORATIVE CODE + CHART GRAPHICS */
+.deco { position: absolute; pointer-events: none; user-select: none; z-index: 0; }
+.deco svg, svg.deco { display: block; overflow: visible; }
+.code-card {
+  text-align: left; padding: 12px 16px 14px; border-radius: 8px;
+  background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .22);
+  opacity: .85; transform: rotate(-3deg);
+}
+.code-card.dark { background: rgba(179, 171, 66, .06); border-color: rgba(179, 171, 66, .35); transform: rotate(2deg); opacity: .7; }
+.code-card .dots { display: flex; gap: 5px; margin-bottom: 8px; }
+.code-card .dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--coral); }
+.code-card .dots i:nth-child(2) { background: var(--olive); }
+.code-card .dots i:nth-child(3) { background: #7aa35c; }
+.code-card pre { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: .78rem; line-height: 1.55; color: #f1e6f5; }
+.code-card.dark pre { color: #cdd4cb; }
+.code-card .k { color: var(--olive); font-weight: 600; }
+.code-card .s { color: var(--coral); }
+.chart-card {
+  padding: 14px; border-radius: 8px; transform: rotate(3deg); opacity: .85;
+  background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .22);
+}
+.chart-card .axis { stroke: rgba(255, 255, 255, .5); stroke-width: 1.5; }
+.chart-card .bar { fill: rgba(255, 255, 255, .28); }
+.chart-card .trend { fill: none; stroke: var(--olive); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.chart-card .dot { fill: var(--coral); }
+.glyph { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-weight: 700; font-size: 2.4rem; opacity: .22; }
+.glyph.small { font-size: 1.8rem; }
+.hero .glyph { color: #fff; }
+.band-dark .glyph { color: var(--olive); opacity: .3; font-size: 1.6rem; }
+.band-light .glyph { color: var(--plum); opacity: .2; }
+.spark polyline { fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.hero .spark polyline { stroke: rgba(255, 255, 255, .35); }
+.band-cta .spark polyline { stroke: rgba(255, 255, 255, .35); }
+.line-deco { opacity: .6; }
+.line-deco .grid line { stroke: rgba(255, 255, 255, .12); stroke-width: 1; }
+.line-deco .trend { fill: none; stroke: var(--olive); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.line-deco .dot { fill: var(--coral); }
+.scatter { opacity: .45; }
+.scatter .axis { stroke: var(--green); stroke-width: 1.5; }
+.scatter circle { fill: var(--plum); }
+.scatter .fit { stroke: var(--coral); stroke-width: 2; stroke-dasharray: 4 4; }
+.donut { opacity: .7; }
+.donut circle { fill: none; stroke-width: 10; }
+.donut .ring { stroke: rgba(255, 255, 255, .1); }
+.donut .seg-a { stroke: var(--olive); }
+.donut .seg-b { stroke: var(--coral); }
+.bars-mini rect { fill: rgba(255, 255, 255, .22); }
+@media (max-width: 900px) { .deco { display: none; } }
 .band-dark { background: var(--forest); color: #fff; }
 .band-light { background: var(--light); color: var(--ink); }
 

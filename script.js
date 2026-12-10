@@ -2,7 +2,7 @@
 document.getElementById("year").textContent = new Date().getFullYear();
 
 // Reveal on scroll
-const targets = document.querySelectorAll(".band > *, .job");
+const targets = document.querySelectorAll(".band > *:not(.deco), .job");
 targets.forEach((el) => el.classList.add("reveal"));
 const io = new IntersectionObserver(
   (entries) =>
