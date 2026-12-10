@@ -20,38 +20,6 @@ body { font-family: "Lora", Georgia, serif; color: var(--ink); background: var(-
 a { color: inherit; }
 ul { list-style: none; }
 
-/* TOP BAR + DRAWER */
-.topbar {
-  position: fixed; inset: 0 0 auto 0; z-index: 20;
-  display: flex; justify-content: space-between; align-items: center;
-  padding: 18px 28px;
-  transition: background .25s;
-}
-.topbar.solid { background: rgba(20, 31, 23, .94); }
-.mark {
-  font-family: "Playfair Display", serif; font-style: italic; font-size: 1.7rem;
-  color: #fff; text-decoration: none; letter-spacing: -1px;
-}
-.menu-btn { background: none; border: 0; cursor: pointer; display: grid; gap: 6px; padding: 6px; }
-.menu-btn span { display: block; width: 26px; height: 2px; background: #fff; transition: transform .25s, opacity .25s; }
-.menu-btn[aria-expanded="true"] span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
-.menu-btn[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
-.menu-btn[aria-expanded="true"] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
-
-.drawer {
-  position: fixed; inset: 0; z-index: 15;
-  background: var(--forest);
-  display: grid; place-items: center;
-  opacity: 0; pointer-events: none; transition: opacity .3s;
-}
-.drawer.open { opacity: 1; pointer-events: auto; }
-.drawer ul { text-align: center; display: grid; gap: 18px; }
-.drawer a {
-  font-family: "Montserrat", sans-serif; font-weight: 700; font-size: clamp(1.6rem, 5vw, 2.6rem);
-  color: #fff; text-decoration: none; text-transform: uppercase; letter-spacing: 1px;
-}
-.drawer a:hover { color: var(--olive); }
-
 /* BUTTONS */
 .box-btn {
   display: inline-block; min-width: 130px; text-align: center;
@@ -70,7 +38,7 @@ ul { list-style: none; }
 .hero {
   min-height: 100vh;
   display: grid; place-items: center; text-align: center;
-  padding: 120px 24px 80px;
+  padding: 80px 24px;
   color: #fff;
   background: var(--plum);
 }
