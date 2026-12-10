@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jordan Lee — Portfolio</title>
+  <meta name="description" content="Portfolio of Jordan Lee, Computer Science student." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#top" class="logo">JL<span>.</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="btn btn-small">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow">Hi, I'm</p>
+      <h1>Jordan Lee.</h1>
+      <h2>Computer Science student building thoughtful, useful software.</h2>
+      <p class="lead">
+        Junior at State University (B.S. Computer Science, Class of 2028) with a minor in Data Science.
+        I like turning messy problems into clean tools — from web apps to data pipelines.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn">See my work</a>
+        <a href="resume.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Download résumé</a>
+      </div>
+      <ul class="socials">
+        <li><a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:you@example.com">Email</a></li>
+      </ul>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h3 class="section-title"><span>01.</span> About me</h3>
+      <div class="about-grid">
+        <div>
+          <p>
+            I got into programming by automating a spreadsheet for my high-school robotics team, and I haven't
+            stopped tinkering since. Today I'm focused on full-stack web development and applied machine learning.
+          </p>
+          <p>
+            Outside of class I mentor first-year students in the CS tutoring center, compete in hackathons,
+            and contribute to open-source projects. I'm currently looking for a
+            <strong>Summer 2027 software engineering internship</strong>.
+          </p>
+          <ul class="facts">
+            <li><strong>GPA</strong> 3.8 / 4.0</li>
+            <li><strong>Relevant courses</strong> Data Structures, Algorithms, Databases, Operating Systems, Machine Learning</li>
+            <li><strong>Based in</strong> Your City, ST</li>
+          </ul>
+        </div>
+        <div class="avatar" aria-hidden="true">JL</div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h3 class="section-title"><span>02.</span> Projects</h3>
+      <div class="cards">
+        <article class="card">
+          <div class="card-top"><span class="tag">Web App</span><span class="year">2026</span></div>
+          <h4>CampusEats</h4>
+          <p>Real-time dining-hall menu and crowd tracker used by 1,200+ students. Built with React, Node.js and PostgreSQL.</p>
+          <ul class="stack"><li>React</li><li>Node.js</li><li>PostgreSQL</li></ul>
+          <div class="card-links"><a href="#" target="_blank" rel="noopener">Code →</a><a href="#" target="_blank" rel="noopener">Live demo →</a></div>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="tag">Machine Learning</span><span class="year">2026</span></div>
+          <h4>StudyBuddy Classifier</h4>
+          <p>Model that tags lecture notes by topic with 91% accuracy, helping students build searchable study guides.</p>
+          <ul class="stack"><li>Python</li><li>scikit-learn</li><li>Flask</li></ul>
+          <div class="card-links"><a href="#" target="_blank" rel="noopener">Code →</a></div>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="tag">Hackathon</span><span class="year">2025</span></div>
+          <h4>GreenRoute</h4>
+          <p>1st place at HackState 2025. Suggests lower-emission commute routes using public transit and bike-share data.</p>
+          <ul class="stack"><li>TypeScript</li><li>Mapbox</li><li>Firebase</li></ul>
+          <div class="card-links"><a href="#" target="_blank" rel="noopener">Code →</a><a href="#" target="_blank" rel="noopener">Devpost →</a></div>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="tag">Systems</span><span class="year">2025</span></div>
+          <h4>Tiny Shell</h4>
+          <p>A Unix shell in C supporting pipes, I/O redirection, and job control — built for Operating Systems.</p>
+          <ul class="stack"><li>C</li><li>Linux</li><li>Make</li></ul>
+          <div class="card-links"><a href="#" target="_blank" rel="noopener">Code →</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <h3 class="section-title"><span>03.</span> Experience</h3>
+      <ol class="timeline">
+        <li>
+          <div class="when">Jun – Aug 2026</div>
+          <div>
+            <h4>Software Engineering Intern · <span>Acme Corp</span></h4>
+            <p>Built an internal dashboard that cut weekly report time by 6 hours; shipped 15+ pull requests to a production Python service.</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">Jan 2025 – Present</div>
+          <div>
+            <h4>CS Peer Tutor · <span>State University Tutoring Center</span></h4>
+            <p>Help 20+ students a week with intro programming and data structures.</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">Sep 2024 – Present</div>
+          <div>
+            <h4>Web Lead · <span>Association for Computing Machinery (ACM) Student Chapter</span></h4>
+            <p>Maintain the chapter website and run workshops on Git and web development.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h3 class="section-title"><span>04.</span> Skills</h3>
+      <div class="skills">
+        <div><h4>Languages</h4><ul class="chips"><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>Java</li><li>C</li><li>SQL</li></ul></div>
+        <div><h4>Frameworks</h4><ul class="chips"><li>React</li><li>Node.js</li><li>Express</li><li>Flask</li><li>scikit-learn</li></ul></div>
+        <div><h4>Tools</h4><ul class="chips"><li>Git</li><li>Docker</li><li>Linux</li><li>PostgreSQL</li><li>Figma</li></ul></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <h3 class="section-title center"><span>05.</span> Get in touch</h3>
+      <p>I'm open to internships, research positions, and interesting collaborations. My inbox is always open.</p>
+      <a href="mailto:you@example.com" class="btn">Say hello</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Jordan Lee · Built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
