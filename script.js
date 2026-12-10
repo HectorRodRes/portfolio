@@ -1,26 +1,26 @@
 // Footer year
 document.getElementById("year").textContent = new Date().getFullYear();
 
-// Mobile menu
-const toggle = document.querySelector(".nav-toggle");
-const menu = document.querySelector(".nav nav");
-toggle.addEventListener("click", () => {
-  const open = menu.classList.toggle("open");
-  toggle.setAttribute("aria-expanded", open);
-});
-menu.querySelectorAll("a").forEach((a) =>
-  a.addEventListener("click", () => {
-    menu.classList.remove("open");
-    toggle.setAttribute("aria-expanded", "false");
-  })
-);
+// Full-screen menu
+const btn = document.querySelector(".menu-btn");
+const drawer = document.querySelector(".drawer");
+const setMenu = (open) => {
+  drawer.classList.toggle("open", open);
+  btn.setAttribute("aria-expanded", open);
+  document.body.style.overflow = open ? "hidden" : "";
+};
+btn.addEventListener("click", () => setMenu(!drawer.classList.contains("open")));
+drawer.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+document.addEventListener("keydown", (e) => e.key === "Escape" && setMenu(false));
 
-// Nav border on scroll
-const nav = document.querySelector(".nav");
-window.addEventListener("scroll", () => nav.classList.toggle("scrolled", window.scrollY > 10));
+// Solid top bar after leaving the hero
+const bar = document.querySelector(".topbar");
+new IntersectionObserver(([e]) => bar.classList.toggle("solid", !e.isIntersecting), {
+  rootMargin: "-80px 0px 0px 0px",
+}).observe(document.querySelector(".hero"));
 
-// Reveal sections on scroll
-const targets = document.querySelectorAll(".section, .card");
+// Reveal on scroll
+const targets = document.querySelectorAll(".band > *, .job, .tile");
 targets.forEach((el) => el.classList.add("reveal"));
 const io = new IntersectionObserver(
   (entries) =>
@@ -30,6 +30,6 @@ const io = new IntersectionObserver(
         io.unobserve(e.target);
       }
     }),
-  { threshold: 0.12 }
+  { threshold: 0.1 }
 );
 targets.forEach((el) => io.observe(el));

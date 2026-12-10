@@ -1,19 +1,19 @@
-# Student Portfolio
+# Hector Rodriguez — Portfolio
 
-A clean, responsive, single-page portfolio for a college student. Plain HTML, CSS, and JavaScript — no build step.
+Personal portfolio site for Hector Rodriguez, Information Science student (Business Analytics minor) at the University of Colorado Boulder.
+
+Plain HTML, CSS, and JavaScript, with no build step.
 
 ## Sections
-Hero · About · Projects · Experience · Skills · Contact
+Home · About & Education · Work Experience · Professional Experience · Community & Leadership · Connect
 
-## Make it yours
-1. Open `index.html` and replace the placeholder name, school, projects, experience, and links
-   (`your-username`, `your-profile`, `you@example.com`).
-2. Add your résumé as `resume.pdf` in this folder.
-3. Tweak colors at the top of `style.css` (`--accent`, `--accent-2`).
+## Editing
+- All content is in `index.html`.
+- Colors are at the top of `style.css` (`--gold`, `--black`).
+- To add a downloadable résumé, put `resume.pdf` in this folder and point the "Résumé" button at it.
 
 ## Run locally
-Just open `index.html` in a browser.
+Open `index.html` in a browser.
 
 ## Publish with GitHub Pages
-In the repo on GitHub: **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)`**.
-Your site will be live at `https://<your-username>.github.io/<repo-name>/`.
+In the repo on GitHub, go to **Settings → Pages → Deploy from a branch → `main` / `(root)`**.

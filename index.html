@@ -3,154 +3,228 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jordan Lee — Portfolio</title>
-  <meta name="description" content="Portfolio of Jordan Lee, Computer Science student." />
+  <title>Hector Rodriguez — Portfolio</title>
+  <meta name="description" content="Hector Rodriguez — Information Science student at the University of Colorado Boulder, Business Analytics minor." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Playfair+Display:wght@400;600&family=Lora:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="nav">
-    <a href="#top" class="logo">JL<span>.</span></a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact" class="btn btn-small">Contact</a>
-    </nav>
+  <header class="topbar">
+    <a href="#top" class="mark" aria-label="Home">HR</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </header>
+
+  <nav class="drawer" aria-label="Main">
+    <ul>
+      <li><a href="#top">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#professional">Professional</a></li>
+      <li><a href="#community">Community</a></li>
+      <li><a href="#connect">Connect</a></li>
+    </ul>
+  </nav>
 
   <main id="top">
     <!-- HERO -->
     <section class="hero">
-      <p class="eyebrow">Hi, I'm</p>
-      <h1>Jordan Lee.</h1>
-      <h2>Computer Science student building thoughtful, useful software.</h2>
-      <p class="lead">
-        Junior at State University (B.S. Computer Science, Class of 2028) with a minor in Data Science.
-        I like turning messy problems into clean tools — from web apps to data pipelines.
-      </p>
-      <div class="hero-cta">
-        <a href="#projects" class="btn">See my work</a>
-        <a href="resume.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Download résumé</a>
-      </div>
-      <ul class="socials">
-        <li><a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="mailto:you@example.com">Email</a></li>
-      </ul>
-    </section>
-
-    <!-- ABOUT -->
-    <section id="about" class="section">
-      <h3 class="section-title"><span>01.</span> About me</h3>
-      <div class="about-grid">
-        <div>
-          <p>
-            I got into programming by automating a spreadsheet for my high-school robotics team, and I haven't
-            stopped tinkering since. Today I'm focused on full-stack web development and applied machine learning.
-          </p>
-          <p>
-            Outside of class I mentor first-year students in the CS tutoring center, compete in hackathons,
-            and contribute to open-source projects. I'm currently looking for a
-            <strong>Summer 2027 software engineering internship</strong>.
-          </p>
-          <ul class="facts">
-            <li><strong>GPA</strong> 3.8 / 4.0</li>
-            <li><strong>Relevant courses</strong> Data Structures, Algorithms, Databases, Operating Systems, Machine Learning</li>
-            <li><strong>Based in</strong> Your City, ST</li>
-          </ul>
+      <div class="hero-inner">
+        <h1>hector</h1>
+        <p class="tagline">INFORMATION SCIENCE &nbsp;|&nbsp; BUSINESS ANALYTICS &nbsp;|&nbsp; OPERATIONS</p>
+        <p class="subtag">Turning real-world operations experience into data-driven decisions.</p>
+        <div class="hero-btns">
+          <a href="#experience" class="box-btn">Résumé</a>
+          <a href="#about" class="box-btn">About</a>
         </div>
-        <div class="avatar" aria-hidden="true">JL</div>
       </div>
     </section>
 
-    <!-- PROJECTS -->
-    <section id="projects" class="section">
-      <h3 class="section-title"><span>02.</span> Projects</h3>
-      <div class="cards">
-        <article class="card">
-          <div class="card-top"><span class="tag">Web App</span><span class="year">2026</span></div>
-          <h4>CampusEats</h4>
-          <p>Real-time dining-hall menu and crowd tracker used by 1,200+ students. Built with React, Node.js and PostgreSQL.</p>
-          <ul class="stack"><li>React</li><li>Node.js</li><li>PostgreSQL</li></ul>
-          <div class="card-links"><a href="#" target="_blank" rel="noopener">Code →</a><a href="#" target="_blank" rel="noopener">Live demo →</a></div>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="tag">Machine Learning</span><span class="year">2026</span></div>
-          <h4>StudyBuddy Classifier</h4>
-          <p>Model that tags lecture notes by topic with 91% accuracy, helping students build searchable study guides.</p>
-          <ul class="stack"><li>Python</li><li>scikit-learn</li><li>Flask</li></ul>
-          <div class="card-links"><a href="#" target="_blank" rel="noopener">Code →</a></div>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="tag">Hackathon</span><span class="year">2025</span></div>
-          <h4>GreenRoute</h4>
-          <p>1st place at HackState 2025. Suggests lower-emission commute routes using public transit and bike-share data.</p>
-          <ul class="stack"><li>TypeScript</li><li>Mapbox</li><li>Firebase</li></ul>
-          <div class="card-links"><a href="#" target="_blank" rel="noopener">Code →</a><a href="#" target="_blank" rel="noopener">Devpost →</a></div>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="tag">Systems</span><span class="year">2025</span></div>
-          <h4>Tiny Shell</h4>
-          <p>A Unix shell in C supporting pipes, I/O redirection, and job control — built for Operating Systems.</p>
-          <ul class="stack"><li>C</li><li>Linux</li><li>Make</li></ul>
-          <div class="card-links"><a href="#" target="_blank" rel="noopener">Code →</a></div>
-        </article>
+    <!-- ABOUT / EDUCATION -->
+    <section id="about" class="band band-dark">
+      <h2 class="big">ABOUT ME</h2>
+      <p class="prose">
+        I'm an Information Science major with a Business Analytics minor at the University of Colorado Boulder,
+        graduating in 2027. I've spent more than three years inside Amazon's fulfillment, sortation, and cross-dock
+        network, and I've worked in finance through Arrupe Jesuit's Corporate Work-Study Program. That gives me a
+        hands-on view of how operations, logistics, and data fit together, and I want to use analytics to make
+        those systems run better.
+      </p>
+
+      <div class="stats">
+        <div><span class="num">3+</span><span class="lbl">years in Amazon operations</span></div>
+        <div><span class="num">400</span><span class="lbl">items picked per hour on average</span></div>
+        <div><span class="num">8</span><span class="lbl">years with FYSH Carpentry</span></div>
+      </div>
+
+      <h3 class="mid">EDUCATION</h3>
+      <div class="edu">
+        <div class="edu-item">
+          <h4>University of Colorado Boulder</h4>
+          <p>B.S. Information Science · Minor in Business Analytics</p>
+          <p class="meta">Class of 2027</p>
+        </div>
+        <div class="edu-item">
+          <h4>Arrupe Jesuit High School</h4>
+          <p>Denver, CO · Corporate Work-Study Program</p>
+          <p class="meta">Class of 2023</p>
+        </div>
       </div>
     </section>
 
-    <!-- EXPERIENCE -->
-    <section id="experience" class="section">
-      <h3 class="section-title"><span>03.</span> Experience</h3>
-      <ol class="timeline">
-        <li>
-          <div class="when">Jun – Aug 2026</div>
-          <div>
-            <h4>Software Engineering Intern · <span>Acme Corp</span></h4>
-            <p>Built an internal dashboard that cut weekly report time by 6 hours; shipped 15+ pull requests to a production Python service.</p>
-          </div>
-        </li>
-        <li>
-          <div class="when">Jan 2025 – Present</div>
-          <div>
-            <h4>CS Peer Tutor · <span>State University Tutoring Center</span></h4>
-            <p>Help 20+ students a week with intro programming and data structures.</p>
-          </div>
-        </li>
-        <li>
-          <div class="when">Sep 2024 – Present</div>
-          <div>
-            <h4>Web Lead · <span>Association for Computing Machinery (ACM) Student Chapter</span></h4>
-            <p>Maintain the chapter website and run workshops on Git and web development.</p>
-          </div>
-        </li>
-      </ol>
+    <!-- WORK EXPERIENCE -->
+    <section id="experience" class="band band-light">
+      <h2 class="big">WORK EXPERIENCE</h2>
+      <p class="kicker">Logistics &amp; operations at scale</p>
+
+      <article class="job">
+        <header>
+          <h3>Amazon Inbound Cross Dock</h3>
+          <p class="meta">Aurora, CO · Jun 2026 – Aug 2026</p>
+        </header>
+        <h4>Warehouse Associate · Universal Induct Station (UIS)</h4>
+        <ul>
+          <li>Processed inbound inventory by scanning barcodes and feeding items onto the UIS automated induction conveyor for sorting to outbound destinations.</li>
+          <li>Cleared jams inside OPEX sortation machines to keep them running smoothly.</li>
+          <li>Kept the station fully supplied by bringing pallets and supplies from the loading docks.</li>
+          <li>Emptied corrugated containers for the whole station and helped coworkers who were falling behind on rate.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <header>
+          <h3>Amazon Fulfillment Center (DEN3)</h3>
+          <p class="meta">Thornton, CO · May 2024 – May 2026</p>
+        </header>
+        <h4>Warehouse Associate · Picker (ARSAW)</h4>
+        <ul>
+          <li>Picked items from robotic pods delivered by Amazon's Hercules drive units at an average of <strong>400 items per hour</strong>.</li>
+          <li>Scanned every pick with a Cognex scanner and checked that items were in good condition to ship to customers.</li>
+          <li>Left the station clean and organized for the next shift.</li>
+        </ul>
+        <h4>Warehouse Associate · Picker Packer</h4>
+        <ul>
+          <li>Selected the correct box size, then picked, scanned, and packed items for each order.</li>
+          <li>Added dunnage and applied shipping labels, barcodes, and special-handling indicators to order specifications.</li>
+          <li>Checked that every order was complete and in good condition before it was sealed.</li>
+        </ul>
+        <h4>Warehouse Associate · Package Handler / Loader</h4>
+        <ul>
+          <li>Scanned and loaded incoming packages from the conveyor into their designated carts.</li>
+          <li>As a water spider, scanned full carts and loaded them into trailers; as a fluid loader, loaded packages straight from the conveyor into trailers.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <header>
+          <h3>Amazon Sortation Center (BDU5)</h3>
+          <p class="meta">Commerce City, CO · Aug 2023 – Apr 2024</p>
+        </header>
+        <h4>Warehouse Associate · Package Handler</h4>
+        <ul>
+          <li>Scanned and loaded packages from the conveyor onto their designated pallets and carts.</li>
+          <li>As a water spider, wrapped completed pallets, printed shipping labels, and staged them for trailer loading.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <header>
+          <h3>UPS Warehouse</h3>
+          <p class="meta">Commerce City, CO · May 2023 – Aug 2023</p>
+        </header>
+        <h4>Package Handler / Loader</h4>
+        <ul>
+          <li>Loaded outbound packages weighing from under 1 lb to 100 lbs into semi-trailers.</li>
+          <li>Cleared conveyor jams and moved rejected packages to the right area so they could be rerouted.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <header>
+          <h3>FYSH Carpentry</h3>
+          <p class="meta">Colorado · Jun 2018 – Present</p>
+        </header>
+        <h4>Labor Worker</h4>
+        <ul>
+          <li>Do a wide range of manual labor, including cleaning, painting, demolition, yard work, and job-site errands.</li>
+        </ul>
+      </article>
     </section>
 
-    <!-- SKILLS -->
-    <section id="skills" class="section">
-      <h3 class="section-title"><span>04.</span> Skills</h3>
-      <div class="skills">
-        <div><h4>Languages</h4><ul class="chips"><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>Java</li><li>C</li><li>SQL</li></ul></div>
-        <div><h4>Frameworks</h4><ul class="chips"><li>React</li><li>Node.js</li><li>Express</li><li>Flask</li><li>scikit-learn</li></ul></div>
-        <div><h4>Tools</h4><ul class="chips"><li>Git</li><li>Docker</li><li>Linux</li><li>PostgreSQL</li><li>Figma</li></ul></div>
+    <!-- PROFESSIONAL EXPERIENCE -->
+    <section id="professional" class="band band-dark">
+      <h2 class="big">PROFESSIONAL EXPERIENCE</h2>
+      <p class="prose small">
+        Through Arrupe Jesuit's <strong>Corporate Work-Study Program</strong>, I trained on the job five days a month
+        during the school year and earned 50% of my high-school tuition.
+      </p>
+
+      <div class="feature">
+        <h3>Public Trust Advisors</h3>
+        <p class="meta">Student Intern · Denver, CO · Aug 2022 – May 2023</p>
+        <p>Supported investment, audit, and compliance work at a public-funds investment advisory firm:</p>
+        <ul>
+          <li>Organized monthly earnings and commercial-paper data into Excel spreadsheets.</li>
+          <li>Researched company investment and earnings information for analysis.</li>
+          <li>Carried out audit confirmations for clients.</li>
+          <li>Compiled county research in Excel for a sales project and updated the employee database for a compliance project.</li>
+          <li>Scanned bank and trade statements and filed them on the shared drive.</li>
+        </ul>
+      </div>
+
+      <div class="feature">
+        <h3>Fidelis Catholic Credit Union</h3>
+        <p class="meta">Bank Teller · Arvada, CO · Sep 2022 – Aug 2023</p>
+        <ul>
+          <li>Handled loan payments, deposits, and withdrawals, including large and small cash transactions.</li>
+          <li>Greeted Spanish- and English-speaking members and directed them to the right service.</li>
+          <li>Scanned checks and documents into the online system and kept records filed.</li>
+        </ul>
+      </div>
+
+      <div class="feature">
+        <h3>Denver Museum of Nature &amp; Science</h3>
+        <p class="meta">Volunteer · Denver, CO · Aug 2019 – Mar 2020</p>
+        <ul>
+          <li>Greeted guests, helped visitors with hands-on experiments, and kept exhibit areas clean.</li>
+        </ul>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="section contact">
-      <h3 class="section-title center"><span>05.</span> Get in touch</h3>
-      <p>I'm open to internships, research positions, and interesting collaborations. My inbox is always open.</p>
-      <a href="mailto:you@example.com" class="btn">Say hello</a>
+    <!-- COMMUNITY -->
+    <section id="community" class="band band-gold">
+      <h2 class="big">COMMUNITY &amp; LEADERSHIP</h2>
+      <div class="tiles">
+        <div class="tile">
+          <h3>CU Denver Pre-Collegiate Program</h3>
+          <p class="meta">Aug 2019 – May 2023</p>
+          <p>Built communication and teamwork skills, learned how to apply for college and scholarships, and heard from current college students about their paths.</p>
+        </div>
+        <div class="tile">
+          <h3>Arrupe Jesuit Volunteer Projects</h3>
+          <p class="meta">Sep 2021 – May 2023</p>
+          <p>Freshman Retreat Leader, GPS Leader, and Freshman Grounds Crew; also provided childcare during Parent Meeting Nights.</p>
+        </div>
+        <div class="tile">
+          <h3>Our Lady of Guadalupe Church</h3>
+          <p class="meta">Aug 2018 – May 2019</p>
+          <p>Volunteered on church and grounds upkeep: cleaning, sweeping, and weeding.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONNECT -->
+    <section id="connect" class="band band-cta">
+      <h2 class="huge">DROP ME A LINE</h2>
+      <p class="cta-sub">looking forward to it.</p>
+      <a href="mailto:Hector.Rodriguez-1@colorado.edu" class="box-btn outline">Email me</a>
     </section>
   </main>
 
   <footer>
-    <p>© <span id="year"></span> Jordan Lee · Built with HTML, CSS &amp; JavaScript</p>
+    <p><a href="mailto:Hector.Rodriguez-1@colorado.edu">Hector.Rodriguez-1@colorado.edu</a> &nbsp;|&nbsp; Denver / Boulder, CO</p>
+    <p class="copy">© <span id="year"></span> Hector Rodriguez</p>
   </footer>
 
   <script src="script.js"></script>
